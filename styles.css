@@ -41,6 +41,9 @@ img, svg { display: block; }
 .dot { display: inline-block; width: 0.26em; height: 0.26em; border-radius: 50%; background: var(--pink); margin-left: 0.08em; margin-bottom: 0.04em; }
 
 /* nav */
+.brand { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; }
+.brand__sep { width: 1px; height: 22px; background: var(--ink-line); }
+.brand__tag { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--muted-dark); line-height: 1.25; }
 .nav { position: fixed; inset: 0 0 auto; z-index: 50; color: var(--cream); transition: background .25s, box-shadow .25s; }
 .nav--solid { background: rgba(19, 18, 23, .88); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--ink-line); }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; }
@@ -216,4 +219,6 @@ img, svg { display: block; }
   .tag { text-align: left; }
   .card__top { flex-direction: column; gap: 14px; }
   .sep { display: none; }
+  .brand { gap: 10px; }
+  .brand__tag { font-size: 10px; letter-spacing: .12em; max-width: 165px; }
 }
